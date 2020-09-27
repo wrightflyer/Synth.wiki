@@ -1,0 +1,2 @@
+To start out I bought a few bits and pieces..
+![](https://lh3.googleusercontent.com/pw/ACtC-3fd7eEDhSciF4HuMcYfTIXeU_bJxjdsuAZEOHbia2XxRwSQlFY9vCkVv6GcfIupU_eHC7IpLSyDLAhsx0yyk3vnNUsvT-3uWxmBrXlE44OSLUphRIAuROa87C9_5ZFqMxvym8uNODB3xpM3smLYbNOb=w1236-h695-no?authuser=0)
