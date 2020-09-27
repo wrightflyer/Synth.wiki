@@ -30,3 +30,22 @@ After that I started to try to make some more "synth like" displays which was pa
 The quality of this screen has to be seen to be believed (and this is even though there's a touch interface on top!)..
 
 ![](https://lh3.googleusercontent.com/pw/ACtC-3cvOjqYyW6uGnznLk01_htZImxCkm-45kQRquVZ752tSv4HEnD4fLngxDUOuKdcjEdzx2mcNLtXWN11G97SpnZ3Ajf8OFF7zMf27bFJbB9g294lZpQZhq-trXk_r7FIuhsBTjCwonMI7yS2WXasbfcz=w1236-h695-no?authuser=0)
+
+Other components I ordered, some "just in case", included tact switches (180 of the things!) partly with the idea of building a piano keyboard with these..
+
+![](https://lh3.googleusercontent.com/pw/ACtC-3dXSn9LXzKxXA6IpdrhsR8QTQ-Eh9FND5w0d1vRQWFwA1BsQB-ifhqaIs1_1VvvbSJT57vHEQJBpwQOTgp8by7OTTMTFqYGjY2KgW1QOfzLyBcRrIIFzeHovPDY0iz1wFZ1Nar_Je2lAAF6YVoR5drg=w1236-h695-no?authuser=0)
+![](https://lh3.googleusercontent.com/pw/ACtC-3eCU0PfeGKZuLKQFtJpRonyWLbSYUClSHjClv6RwRy8j0KlU0SN43m_4-JihNBDqyqb7UsO9WLSj1qsJE642Xb2h0eJlMRDZ7PE8KrsWrc-IkP_SwgFIntQ1_Vl98RF6Cu9rrQNhqfTNBXva97rYOt-=w1236-h695-no?authuser=0)
+
+Also a bunch of potentiometers to make a "bank of knobs" for adjusting things like oscillators, ADSR, LFOs etc...
+![](https://lh3.googleusercontent.com/pw/ACtC-3dM7k7Rm7_SbulJ07f1UwO9rnr2QwYFn6UBMtjd5mCIJrzhwPXtudML837T1t06gx2p27EguiE8hJsSlhq6KvrUUDYqDcxm4QkxfudoGrv_B6D3zEB2nLlTeju_VCrXN8bWUlhutbrVhS73DxA3YbC7=w1236-h695-no?authuser=0)
+
+But actually I much prefer the idea of "encoders" (as they can be "soft assigned" to various tasks and don't hold a setting (that is in the software) so I got 8 of these and some really nice black aluminium knobs to go on them..
+
+![](https://lh3.googleusercontent.com/pw/ACtC-3c2PNnGZppxwAsZPceoxCffXvxUM85mldYXK5SMq6u9aaCc-eAJLjNagqOdcfRPIHQ2rivsHMMpH8P99DEvvwHthRyyenW5jyG_6XCzOPv4CFgIE444tQdE8a4HuljecQ9MfBiuEGFNJPVlcbMw9fYx=w1236-h695-no?authuser=0)
+
+A possibly even whackier idea (though I later discovered the Akai MPK already does this) was to replace the usual pitch and modulation sliders/controls with a dual axis joystick (like a PS4 controller joystick) so I bought a bag full for half nothing...
+![](https://lh3.googleusercontent.com/pw/ACtC-3eu3r14Ix4UctbunfMCpWCaErzAxwTchRXqFqM1yBfOJKHeYNRASeNr9gUVN2zKdEAVSYYwGk5vhg7blYACvoFVTFqJQq3dg2bS1yuLv_9PRLW3YDUXdNHgn5D_XO3537tFFw3F4emWkIxCegM7TO_H=w1236-h695-no?authuser=0)
+
+A few more things I got were stuff like connector wires, some RGB LEDs (every piece of electronics needs an LED to flash!!) and I had followed Dave's videos about making a MIDI-In using an 6N138 opto isolator but in the end I just got a ready-made board so I could connect a 5pin DIN MIDI keyboard to my synth to control it (maybe from a "controller keyboard") but in the end there are so many ways to "feed" input into the things this may not be necessary...
+![](https://lh3.googleusercontent.com/pw/ACtC-3c1n3-nZ2Xumh0pusrcdfUVOR6WyFXY0l6G33asPKTkbS5XlHjMCzgmDystOUHh4mEclBT8_OZ4YsJg1PCxgNOyb5C4r9plrwYX3hDI8yt35tL6dpiZXnWZDu52DGhypuLNNkRn0_OQPKLumrlIw1Bb=w1236-h695-no?authuser=0)
+
