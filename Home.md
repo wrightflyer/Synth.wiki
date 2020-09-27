@@ -1,4 +1,4 @@
-Building my own synth.
+# Building my own synth.
 
 Long story short. I owned a Casio VL-1 VLTone...
 ![VL-1](https://encyclotronic.com/uploads/monthly_2016_12/Casio_tone_vl_1.jpg.df4fc87e7dd4fa23220b38502c5db283.jpg)
@@ -51,3 +51,5 @@ So I started to look at what you could do with Teensy 4 + Audio Adapter to make 
   video: https://youtu.be/l34CNfwfuIY
 * Pt 10, details: https://www.notesandvolts.com/2019/01/teensy-synth-part-10-hardware.html
   video: https://youtu.be/Inwbu9DgVeU
+
+Thus inspired I ordered up some components 
