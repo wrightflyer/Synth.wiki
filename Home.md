@@ -31,13 +31,23 @@ So I looked into Teensy and found that the Teensy 4.0 and Teensy 4.1 (for about 
 
 So I started to look at what you could do with Teensy 4 + Audio Adapter to make a synth and that's when I found this inspirational set of YouTube videos by Dave at "Notes & Volts":
 
-Pt 1, details: https://www.notesandvolts.com/2018/05/teensy-synth-part-1.html video: https://youtu.be/UJcZxyB5rVc
-Pt 2, details: https://www.notesandvolts.com/2018/06/teensy-synth-part-2.html video: https://youtu.be/qWd60HWCCVI
-Pt 3, details: https://www.notesandvolts.com/2018/06/teensy-synth-part-3-keyboard.html video: https://youtu.be/IoADj8dvTQc
-Pt 4, details: https://www.notesandvolts.com/2018/07/teensy-synth-part-4-adsr.html video: https://youtu.be/wHkcb9NAnzs
-Pt 5, details: https://www.notesandvolts.com/2018/07/teensy-synth-part-5-waveform-select.html video: https://youtu.be/RQWKPd6XH54
-Pt 6, details: https://www.notesandvolts.com/2018/08/teensy-synth-part-6-filter.html video: https://youtu.be/6VDNHlFealo
-Pt 7, details: https://www.notesandvolts.com/2018/08/teensy-synth-part-7-pitch-bend.html video: https://youtu.be/O1TU3DiBy4E
-Pt 8, details: https://www.notesandvolts.com/2018/09/teensy-synth-part-8-lfo.html video: https://youtu.be/zphkBTkOIyQ
-Pt 9, details: https://www.notesandvolts.com/2018/11/teensy-synth-part-9-midi-input.html video: https://youtu.be/l34CNfwfuIY
-Pt 10, details: https://www.notesandvolts.com/2019/01/teensy-synth-part-10-hardware.html video: https://youtu.be/Inwbu9DgVeU
+* Pt 1, details: https://www.notesandvolts.com/2018/05/teensy-synth-part-1.html 
+  video: https://youtu.be/UJcZxyB5rVc
+* Pt 2, details: https://www.notesandvolts.com/2018/06/teensy-synth-part-2.html 
+  video: https://youtu.be/qWd60HWCCVI
+* Pt 3, details: https://www.notesandvolts.com/2018/06/teensy-synth-part-3-keyboard.html 
+  video: https://youtu.be/IoADj8dvTQc
+* Pt 4, details: https://www.notesandvolts.com/2018/07/teensy-synth-part-4-adsr.html
+  video: https://youtu.be/wHkcb9NAnzs
+* Pt 5, details: https://www.notesandvolts.com/2018/07/teensy-synth-part-5-waveform-select.html
+  video: https://youtu.be/RQWKPd6XH54
+* Pt 6, details: https://www.notesandvolts.com/2018/08/teensy-synth-part-6-filter.html
+  video: https://youtu.be/6VDNHlFealo
+* Pt 7, details: https://www.notesandvolts.com/2018/08/teensy-synth-part-7-pitch-bend.html
+  video: https://youtu.be/O1TU3DiBy4E
+* Pt 8, details: https://www.notesandvolts.com/2018/09/teensy-synth-part-8-lfo.html
+  video: https://youtu.be/zphkBTkOIyQ
+* Pt 9, details: https://www.notesandvolts.com/2018/11/teensy-synth-part-9-midi-input.html
+  video: https://youtu.be/l34CNfwfuIY
+* Pt 10, details: https://www.notesandvolts.com/2019/01/teensy-synth-part-10-hardware.html
+  video: https://youtu.be/Inwbu9DgVeU
