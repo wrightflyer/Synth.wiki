@@ -1,7 +1,7 @@
 Building my own synth.
 
 Long story short. I owned a Casio VL-1 VLTone...
-![VL-1](https://photos.google.com/share/AF1QipMuob4MQYmVwjbET_pb570nE4Om9Nr3Gx4ioqe4F97PC28dtSMch0LAKCMeC-Fzbg/photo/AF1QipMG-XWieilve9Oz9fOh1wqYcqvPe00UhVAUkQA8?key=ZFozc2FGUGgyQkpsTG5uZVBzZmFja3hZSGlFYjJn)
+![VL-1](https://photos.app.goo.gl/RUYa23jYtY42zEtN7)
 It was too cool for cucumbers. Google it if you don't know it. Ostensibly a calculator but with a piano keyboard, a number of tones, a number of rhythms and possibly coolest of all... an **ADSR**. If you just said "WTF?" you may be in the wrong place.
 
 My VL-1 died, something about the zebra strip that connected the small LCD to the main PCB.
