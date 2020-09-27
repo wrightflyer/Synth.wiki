@@ -52,4 +52,4 @@ So I started to look at what you could do with Teensy 4 + Audio Adapter to make 
 * Pt 10, details: https://www.notesandvolts.com/2019/01/teensy-synth-part-10-hardware.html
   video: https://youtu.be/Inwbu9DgVeU
 
-Thus inspired I ordered up some components 
+Thus inspired I ordered up some [Components](https://github.com/wrightflyer/Synth/wiki/Components) 
