@@ -5,3 +5,6 @@ This £20 marvel, Teensy 4.0, is a 600MHz computer. I still find this utterly in
 
 To accompany the Teensy I also got the Audio Adapter..
 ![](https://lh3.googleusercontent.com/pw/ACtC-3eURuk9JUa1FADpS0OzwVAM2AqBWxjSs_Wa4kpgoItcZ4jxSJ6pDIHdjrFtI7PUN8hzFPoUM5evSdqwB8GW-Hoh9K7nJcfNiTx8-IE8KnV5oEz_yTkuBkonLO4pyy9S_tANyuOxw4VEc1wYFwmyMOl_=w1236-h695-no?authuser=0)
+
+As the pictures maybe already show I got a bunch of header pins to solder to the boards. I wanted to make them "Stackable" so waited a couple of days to get hold of some stackable headers which really are worth getting..
+![](https://lh3.googleusercontent.com/pw/ACtC-3eGuQqxRghPPli4ALfNdchWZqLLDgQvwdqxQNsgYz2XoJxaaXRUXqvWqn6zMTk-v7d-VVsr9tnzlMXfhaNVMuYTKAfmtRjunhZaV1UP7biY7w58Qih9E0hWpk4DVSxymScJSZ2izXXn9aD_oUjtXWhj=w1236-h695-no?authuser=0)
