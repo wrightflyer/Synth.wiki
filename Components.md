@@ -8,3 +8,6 @@ To accompany the Teensy I also got the Audio Adapter..
 
 As the pictures maybe already show I got a bunch of header pins to solder to the boards. I wanted to make them "Stackable" so waited a couple of days to get hold of some stackable headers which really are worth getting..
 ![](https://lh3.googleusercontent.com/pw/ACtC-3eGuQqxRghPPli4ALfNdchWZqLLDgQvwdqxQNsgYz2XoJxaaXRUXqvWqn6zMTk-v7d-VVsr9tnzlMXfhaNVMuYTKAfmtRjunhZaV1UP7biY7w58Qih9E0hWpk4DVSxymScJSZ2izXXn9aD_oUjtXWhj=w1236-h695-no?authuser=0)
+
+While I could win awards for exactly how piss poor my soldering is I eventually ended up with a sandwich... (and it only worked!!)...
+![](https://lh3.googleusercontent.com/pw/ACtC-3evCY7Wolv5PWNc1gtEc976elGj4vS6eFbgHFUjKXxJQYDa2RS9aZXNoSNrbcUnNvVy287Dhdsuo6E0jkMCJEVetkAvxY1lCa2E8BZA9dxjxfRbKjejpNdm6LPCItS4Psy6AdgRh_yFinj15_qX-SOw=w1236-h695-no?authuser=0)
