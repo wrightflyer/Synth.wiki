@@ -16,4 +16,4 @@ I also ran an experiment to test the touch interface of the ILI9341 display. The
 
 [Teensy records and replays screen touches](https://www.youtube.com/watch?v=JX2qGT2LkCs)
 
-[![](https://photos.google.com/share/AF1QipMuob4MQYmVwjbET_pb570nE4Om9Nr3Gx4ioqe4F97PC28dtSMch0LAKCMeC-Fzbg/photo/AF1QipM2oWPszdRmDuWWCUlgKgzlEY_sPjW67z54hH_6?key=ZFozc2FGUGgyQkpsTG5uZVBzZmFja3hZSGlFYjJn)](https://www.youtube.com/watch?v=JX2qGT2LkCs)
+[![](https://lh3.googleusercontent.com/pw/ACtC-3dvUTgbeXnfX5Q_is1xhCHpbnBumw6jVa7Npo6vNi7gTkJXOxkGVQx9fW753BPr__3ZzibXaaeXWCUgnMKTbG6n4Crr3nUEg6lXzc4nN2L7iZI3BaCXOvFdtMRg8-nWMLr266Oe8mpnRHVf0SJcg8QX=w893-h560-no?authuser=0)](https://www.youtube.com/watch?v=JX2qGT2LkCs)
