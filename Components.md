@@ -49,3 +49,11 @@ A possibly even whackier idea (though I later discovered the Akai MPK already do
 A few more things I got were stuff like connector wires, some RGB LEDs (every piece of electronics needs an LED to flash!!) and I had followed Dave's videos about making a MIDI-In using an 6N138 opto isolator but in the end I just got a ready-made board so I could connect a 5pin DIN MIDI keyboard to my synth to control it (maybe from a "controller keyboard") but in the end there are so many ways to "feed" input into the things this may not be necessary...
 ![](https://lh3.googleusercontent.com/pw/ACtC-3c1n3-nZ2Xumh0pusrcdfUVOR6WyFXY0l6G33asPKTkbS5XlHjMCzgmDystOUHh4mEclBT8_OZ4YsJg1PCxgNOyb5C4r9plrwYX3hDI8yt35tL6dpiZXnWZDu52DGhypuLNNkRn0_OQPKLumrlIw1Bb=w1236-h695-no?authuser=0)
 
+Now I'm not sure if I can actually make any use of this but for £6 (yup just six pounds) on ebay I got this brand new item:
+
+![](https://lh3.googleusercontent.com/pw/ACtC-3dJBzHW-XtfMqacnpx0707xHHTS8wpWFPujbEDtc5jCEUU4zPmdgVLm_BytERbaQDOmct4D8G0UiCSPKR_Irz3qugEwvq2dyDvzNkNDfRmiFkO-zYG_ePplCZrR41eB0_V0irZ4ZgIBAeeRYkq0Itxz=w1718-h967-no?authuser=0)
+
+It irritates our cat Amelia so I probably can't play it but I have opened it up to see if I can simply re-use the keyboard plastics from it. There is a wide ribbon cable across from the keyboard part to the main PCB so I may be able to "buzz out the matrix" and hack into it there. Bit on the other hand the PCB with the actual keyboard buttons is only held against the keys by mounts moulded into the plastic so I don't think it can be fully extracted to be used separately. So I may look at alternatives for creating a keyboard. One idea is to pull a part one of two Akai SynthStation 25's I have...
+
+![](https://community.atmel.com/sites/default/files/pm_files/akai25.png)
+(stock photo!)
