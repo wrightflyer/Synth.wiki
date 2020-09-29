@@ -16,4 +16,4 @@ I also ran an experiment to test the touch interface of the ILI9341 display. The
 
 [Teensy records and replays screen touches](https://www.youtube.com/watch?v=JX2qGT2LkCs)
 
-![](https://community.atmel.com/sites/default/files/pm_files/touch_demo.pnghttps://community.atmel.com/sites/default/files/pm_files/touch_demo.png)
+![](https://community.atmel.com/sites/default/files/pm_files/touch_demo.png)
