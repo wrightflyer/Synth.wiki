@@ -4,16 +4,16 @@ So to test encoder reading and RGB LED control I wired both up to a traditional 
 
 [RGB LED and Encoder](https://youtu.be/_IHwLO7U4fM)
 
-![](https://community.atmel.com/sites/default/files/pm_files/led_enc.png)
+[![](https://community.atmel.com/sites/default/files/pm_files/led_enc.png)](https://youtu.be/_IHwLO7U4fM)
 
 I also wanted to try out the encoder with Teensy 4 so connected it to the MIDI CC that adjusts Sustain and to replace pitch wheel and modulation wheel I wanted to try a 2 axis joystick so wired this to the control channels for Attack and Sustain. A short video of that here..
 
 [Teensy with encoder + 2axis joystick ](https://youtu.be/fmQxh2z7Bv4)
 
-![](https://community.atmel.com/sites/default/files/pm_files/2axisJoy.png)
+[![](https://community.atmel.com/sites/default/files/pm_files/2axisJoy.png)](https://youtu.be/fmQxh2z7Bv4)
 
 I also ran an experiment to test the touch interface of the ILI9341 display. The trickiest bit of this was getting the calibration right. I posted the code to https://github.com/wrightflyer/mouse_graphics which has both a Visual Studio 2013 project for a mouse driven Windows program then also "teensy_touch" which is a Teensy 4 sketch to try something similar on the ILI9341+Teensy 4. It records touches in a point array then can play it back later "animated" and with a pen of varying width. My idea is that the power on "splash screen" will ultimately animate drawing the name of the synth in this way. So here's the video of the Teensy recording/replaying..
 
 [Teensy records and replays screen touches](https://www.youtube.com/watch?v=JX2qGT2LkCs)
 
-![](https://community.atmel.com/sites/default/files/pm_files/touch_demo.png)
+[![](https://community.atmel.com/sites/default/files/pm_files/touch_demo.png)](https://www.youtube.com/watch?v=JX2qGT2LkCs)
