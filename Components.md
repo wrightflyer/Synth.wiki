@@ -57,3 +57,6 @@ It irritates our cat Amelia so I probably can't play it but I have opened it up 
 
 ![](https://community.atmel.com/sites/default/files/pm_files/akai25.png)
 <br>(stock photo!)
+
+Just testing...
+![](https://lh3.googleusercontent.com/pw/ACtC-3cOc4c6OumND5UW4U-4C3LjpvSXfbimkCePhq-eAKt0Q_1pyIHxTuWEgDoFpmnDg9U3fLA5bN3LhcpZ1uBUQ8nkh_FNjAJQPioYHVMxhhtxF60IgIlNQhQVhs39Nx6bO6f6Mvt9vCw2VZvEzc0udBca=w644-h527-no?authuser=0)
