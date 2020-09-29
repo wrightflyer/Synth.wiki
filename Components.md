@@ -53,7 +53,7 @@ Now I'm not sure if I can actually make any use of this but for £6 (yup just si
 
 ![](https://lh3.googleusercontent.com/pw/ACtC-3dJBzHW-XtfMqacnpx0707xHHTS8wpWFPujbEDtc5jCEUU4zPmdgVLm_BytERbaQDOmct4D8G0UiCSPKR_Irz3qugEwvq2dyDvzNkNDfRmiFkO-zYG_ePplCZrR41eB0_V0irZ4ZgIBAeeRYkq0Itxz=w1718-h967-no?authuser=0)
 
-It irritates our cat Amelia so I probably can't play it but I have opened it up to see if I can simply re-use the keyboard plastics from it. There is a wide ribbon cable across from the keyboard part to the main PCB so I may be able to "buzz out the matrix" and hack into it there. Bit on the other hand the PCB with the actual keyboard buttons is only held against the keys by mounts moulded into the plastic so I don't think it can be fully extracted to be used separately. So I may look at alternatives for creating a keyboard. One idea is to pull a part one of two Akai SynthStation 25's I have...
+It irritates our cat Amelia so I probably can't play it but I have opened it up to see if I can simply re-use the keyboard plastics from it. There is a wide ribbon cable across from the keyboard part to the main PCB so I may be able to "buzz out the matrix" and hack into it there. But on the other hand the PCB with the actual keyboard buttons is only held against the keys by mounts moulded into the plastic so I don't think it can be fully extracted to be used separately. So I may look at alternatives for creating a keyboard. One idea is to pull a part one of two Akai SynthStation 25's I have...
 
 ![](https://community.atmel.com/sites/default/files/pm_files/akai25.png)
-(stock photo!)
+<br>(stock photo!)
