@@ -4,7 +4,7 @@ So to test encoder reading and RGB LED control I wired both up to a traditional 
 
 [RGB LED and Encoder](https://youtu.be/_IHwLO7U4fM)
 
-[![](https://community.atmel.com/sites/default/files/pm_files/led_enc.png)](https://youtu.be/_IHwLO7U4fM)
+[![](https://lh3.googleusercontent.com/pw/ACtC-3cOc4c6OumND5UW4U-4C3LjpvSXfbimkCePhq-eAKt0Q_1pyIHxTuWEgDoFpmnDg9U3fLA5bN3LhcpZ1uBUQ8nkh_FNjAJQPioYHVMxhhtxF60IgIlNQhQVhs39Nx6bO6f6Mvt9vCw2VZvEzc0udBca=w644-h527-no?authuser=0)](https://youtu.be/_IHwLO7U4fM)
 
 I also wanted to try out the encoder with Teensy 4 so connected it to the MIDI CC that adjusts Sustain and to replace pitch wheel and modulation wheel I wanted to try a 2 axis joystick so wired this to the control channels for Attack and Sustain. A short video of that here..
 
