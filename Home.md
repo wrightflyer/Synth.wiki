@@ -1,1 +1,1 @@
-Welcome to the Synth wiki!
+It all started with a [Big Idea](https://github.com/wrightflyer/Synth/wiki/The-Big-Idea)
