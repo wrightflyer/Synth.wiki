@@ -1,7 +1,9 @@
-It all started with a [Big Idea](https://github.com/wrightflyer/Synth/wiki/The-Big-Idea)
+# Pages here
+(in roughly chronological order!)
 
-So I did some [Research](https://github.com/wrightflyer/Synth/wiki/Research---Soft-Synths-and-really-cool-Android-apps)
-
-And bought some [Components](https://github.com/wrightflyer/Synth/wiki/Components)
-
-Then tried some [Experiments](https://github.com/wrightflyer/Synth/wiki/Experiments)
+Link | Description
+:-----:|:------------:
+[Big Idea](https://github.com/wrightflyer/Synth/wiki/The-Big-Idea) | It all started here
+[Research](https://github.com/wrightflyer/Synth/wiki/Research---Soft-Synths-and-really-cool-Android-apps) | Looking at other stuff for ideas
+[Components](https://github.com/wrightflyer/Synth/wiki/Components) | Bits and pieces I bought to get started
+[Experiments](https://github.com/wrightflyer/Synth/wiki/Experiments) | Some initial experiments
