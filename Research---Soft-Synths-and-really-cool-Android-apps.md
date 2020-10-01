@@ -42,7 +42,7 @@ https://play.google.com/store/apps/details?id=com.gallantrealm.modsynth&hl=en
 
 This image gives an idea of the way it's used with blocks and lines defining how the synth is wired together...
 
-https://lh3.googleusercontent.com/N6P5H_TVv0KA4Swc7yt1GH2aCd9ULAniz8TnY5GiCis1EzKaAEOBB6dTwIzgGxZ-gI8=w1366-h695-rw
+![](https://lh3.googleusercontent.com/N6P5H_TVv0KA4Swc7yt1GH2aCd9ULAniz8TnY5GiCis1EzKaAEOBB6dTwIzgGxZ-gI8=w1366-h695-rw)
 
 If I can generate something in hardware with Teensy as the sound engine that is even just 1/10th as good as that I will feel I have succeeded. I can't recommend it highly enough.
 
