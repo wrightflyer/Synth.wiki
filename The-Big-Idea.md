@@ -29,7 +29,50 @@ In that I pointed out to AVR users that there was an "Arduino" but instead of th
 
 So I looked into Teensy and found that the Teensy 4.0 and Teensy 4.1 (for about £20 and £28 resp) also had an "Audio Adapter" which is basically a fancy DAC that uses I2S (serial interface specifically for PCM audio) to connect to the I2S peripheral in the Teensy and act as a sound output (and possibly input).
 
-So I started to look at what you could do with Teensy 4 + Audio Adapter to make a synth and that's when I found this inspirational set of YouTube videos by Dave at "Notes & Volts":
+Apart from the fact that Paul Stoffregen at PJRC who designed and built Teensy had also developed a rich audio library to work with the powerful little micro board perhaps the coolest thing of all is this:
+
+https://www.pjrc.com/teensy/gui/?info=AudioSynthWaveformModulated
+
+![Audio editor](https://lh3.googleusercontent.com/pw/ACtC-3d8_8Uf1xaP12BP_phLR7awERkcJtcwROVnwhIUjLDpdLzcE1huhhWjiiZAYDnDKdZycvm82fD0OWb6ODrzxl9tJdn8fuMCGgGPeDECyilWqAQMVqn_0-3qbw2VR84eHJiGKP7ilFen7wKm8xYSQ_VN=w1718-h864-no?authuser=0)
+
+This is so cool - it really is like a Lego set - you pick your building blocks from down the left, drag them into the middle then use the mouse to drag connecting wires between them and all of a sudden you have a synth design and it will then generate the source code that defines the connection arrangement..
+
+```#include <Audio.h>
+#include <Wire.h>
+#include <SPI.h>
+#include <SD.h>
+#include <SerialFlash.h>
+
+// GUItool: begin automatically generated code
+AudioSynthWaveform       LFO1;           //xy=140,147
+AudioSynthWaveform       LFO2;           //xy=142,201
+AudioSynthWaveformModulated waveformMod1;   //xy=302,148
+AudioSynthWaveformModulated waveformMod2;   //xy=303,191
+AudioSynthNoisePink      pink1;          //xy=308,232
+AudioMixer4              mixer1;         //xy=464,193
+AudioFilterStateVariable filter1;        //xy=600,196
+AudioMixer4              Filter_Select;  //xy=755,199
+AudioEffectEnvelope      envelope1;      //xy=913,199
+AudioOutputI2S           i2s1;           //xy=1074,200
+AudioConnection          patchCord1(LFO1, 0, waveformMod1, 0);
+AudioConnection          patchCord2(LFO2, 0, waveformMod2, 0);
+AudioConnection          patchCord3(waveformMod1, 0, mixer1, 0);
+AudioConnection          patchCord4(waveformMod2, 0, mixer1, 1);
+AudioConnection          patchCord5(pink1, 0, mixer1, 2);
+AudioConnection          patchCord6(mixer1, 0, filter1, 0);
+AudioConnection          patchCord7(filter1, 0, Filter_Select, 0);
+AudioConnection          patchCord8(filter1, 1, Filter_Select, 1);
+AudioConnection          patchCord9(filter1, 2, Filter_Select, 2);
+AudioConnection          patchCord10(Filter_Select, envelope1);
+AudioConnection          patchCord11(envelope1, 0, i2s1, 0);
+AudioConnection          patchCord12(envelope1, 0, i2s1, 1);
+AudioControlSGTL5000     sgtl5000_1;     //xy=644,111
+// GUItool: end automatically generated code
+```
+
+With any block in the design highlighted (or selected at the left) the panel on the right gives full documentation of the functionality available.
+
+Having seen all this I started to look at what you could do with Teensy 4 + Audio Adapter to make a synth and that's when I found this inspirational set of YouTube videos by Dave at "Notes & Volts":
 
 * Pt 1, details: https://www.notesandvolts.com/2018/05/teensy-synth-part-1.html 
   video: https://youtu.be/UJcZxyB5rVc
