@@ -52,11 +52,11 @@ But, to be clear, I didn't see that and think "I want to build one of those". I 
 
 Reading around about synth topics in general I thought the following is a brilliant series of articles about the core components of synthensizers:
 
-![](https://www.perfectcircuit.com/signal/learn-synthesis)
+![Learn Synthesis](https://www.perfectcircuit.com/signal/learn-synthesis)
 
 Also synthesizers.com is a site trying to sell real modular synth systems but they also have a great set of educational videos that basically explain things from the ground up:
 
-https://synthesizers.com/tutorials.html leading to...
+https://synthesizers.com/tutorials.html leading to... <br>
 https://www.youtube.com/playlist?list=PLvm7myerzlkAuECUHK9qiicbpyXQG0wlT
 
 Oh and while talking about synthesizers.com I have to share this picture:
