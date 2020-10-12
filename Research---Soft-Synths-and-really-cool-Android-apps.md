@@ -48,7 +48,7 @@ If I can generate something in hardware with Teensy as the sound engine that is 
 
 But, to be clear, I didn't see that and think "I want to build one of those". I initially thought "I want to build a modular synth that is portable (like a VL-Tone). Then while I was doing background reading and research I happened to download that app and thought "tickle me pink and call me Gertrude, but this is exactly the kind of thing I want to do". If my final design ends up looking and behaving a lot like that I'm afraid I can't help it because, by a coincidence, it was an existing implementation of almost exactly what I had independently thought of.
 
-##Other research
+### Other research
 
 Reading around about synth topics in general I thought the following is a brilliant series of articles about the core components of synthensizers:
 
@@ -56,6 +56,7 @@ Reading around about synth topics in general I thought the following is a brilli
 
 Also synthesizers.com is a site trying to sell real modular synth systems but they also have a great set of educational videos that basically explain things from the ground up:
 
+https://synthesizers.com/tutorials.html leading to...
 https://www.youtube.com/playlist?list=PLvm7myerzlkAuECUHK9qiicbpyXQG0wlT
 
 Oh and while talking about synthesizers.com I have to share this picture:
