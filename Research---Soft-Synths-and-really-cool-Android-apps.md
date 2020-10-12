@@ -47,3 +47,21 @@ This image gives an idea of the way it's used with blocks and lines defining how
 If I can generate something in hardware with Teensy as the sound engine that is even just 1/10th as good as that I will feel I have succeeded. I can't recommend it highly enough.
 
 But, to be clear, I didn't see that and think "I want to build one of those". I initially thought "I want to build a modular synth that is portable (like a VL-Tone). Then while I was doing background reading and research I happened to download that app and thought "tickle me pink and call me Gertrude, but this is exactly the kind of thing I want to do". If my final design ends up looking and behaving a lot like that I'm afraid I can't help it because, by a coincidence, it was an existing implementation of almost exactly what I had independently thought of.
+
+##Other research
+
+Reading around about synth topics in general I thought the following is a brilliant series of articles about the core components of synthensizers:
+
+![](https://www.perfectcircuit.com/signal/learn-synthesis)
+
+Also synthesizers.com is a site trying to sell real modular synth systems but they also have a great set of educational videos that basically explain things from the ground up:
+
+https://www.youtube.com/playlist?list=PLvm7myerzlkAuECUHK9qiicbpyXQG0wlT
+
+Oh and while talking about synthesizers.com I have to share this picture:
+
+![](https://synthesizers.com/studio110.html)
+
+![](https://synthesizers.com/products/systems/studio/studio110_2_1000.jpg)
+
+This bad boy will cost you $15,249.50 (love the .50 on the end of that!!). I hope to end up with something similar ;-)
