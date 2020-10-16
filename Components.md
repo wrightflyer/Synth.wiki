@@ -70,13 +70,13 @@ Finally (for now!). To be able to use either the laptop or even a tablet as a MI
 
 ![](https://lh3.googleusercontent.com/pw/ACtC-3fzuu6oZUkmKne44NNP-hKC_YDXcYGaIEZ9cK5S-s_uMkYUVOQSccDocc20itaCbV0zd-N7Ldze8R6crOJWSl65VYghG8HKK2Hlu89CjmCQ2GWd9AKdCNf-PscVg4Mv1qLoQxcmyR_TZN1xylI7t8xA=w1718-h836-no?authuser=0)
 
-In order to let the synth connect wirelessly to my main Sony HT-XT1 sound system and also my Sony WH-CH700N headphones I used the fact that Amazon where having a "Prime Day" to pick this up for a bargain price:
+In order to let the synth connect wirelessly to my main Sony HT-XT1 sound system and also my Sony WH-CH700N headphones I used the fact that Amazon where having a "Prime Day" to pick this Bluetooth transmitter up for a bargain price:
 
 ![Bluetooth adapter](https://lh3.googleusercontent.com/pw/ACtC-3cwMzM4QTifhGsR-w4Aij8gBAf9wtF1KlnuMeW2nPfGpoeL42q0nZe_8GZgTTYXaONvAs7SqpOaZ1YnkM63sSmKa2G4siyZP9_B2UWkLe52rCsMgXaOc1BTB0HbEu8_DN03zGeH5lICxsKtXQhEsZxF=w616-h896-no?authuser=0)
 
-It's surprisingly small (the jack in the picture is a 2.5mm stereo jack to give an idea of scale) but it works wonderfully and allows the Teensy Audio adapter to connect to a powerful sound system. So while I have used a wired connection to a Logitech Mini Boombox previously this allows for the kind of deep sound system the output deserves.
+It's surprisingly small (the jack in the picture is a 3.5mm stereo jack to give an idea of scale) but it works wonderfully and allows the Teensy Audio adapter to connect to a powerful sound system. So while I have used a wired connection to a Logitech Mini Boombox previously this allows for the kind of deep sound system the output deserves. I can also use it to connect to non-Bluetooth devices like my old Ymaha SY-35 synthesizer which will allow me to play that through the sound system too. (I got a 3.5mm to 1/4" jack adapter on Prime Day too).
 
-Perhaps my best buy so far is a bargain I got in an eBay auction - an Alesis QX25...
+Perhaps my best buy so far is a bargain I got in a £40 eBay auction - an Alesis QX25...
 
 ![Alesis QX25](https://camo.githubusercontent.com/da7a0125168d5376e41534ea40eff4bbd00434d1/68747470733a2f2f6c68332e676f6f676c6575736572636f6e74656e742e636f6d2f70772f414374432d336478303078796956535a39454e536e4f5a545270464a56366c793278626d7a6f766b517866393170584a34304f354d535f644a2d68395262484e774653344e5343734e626b39324173496d32642d595a6a4a4b4d77786e4571736b564a415361735f2d3037627256617750657458367056352d303342452d5752436b6c3379396e4b563255703030565f76714a4d4830645359356b593d77313731382d683833362d6e6f3f61757468757365723d30)
 
