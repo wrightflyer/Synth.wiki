@@ -114,7 +114,7 @@ Many are commercial so you'd have to pay to access them but a number are "open" 
 
 Sure it's not as fancy looking as some of the things other have managed to do with Ctrlr:
 
-![Fancy example](https://ctrlr.org/wp-content/uploads/2020/05/DX11-Editor-Screenshot.png)
+![Fancy example](https://lh3.googleusercontent.com/pw/ACtC-3eNpYOqHEAvcd5kyxQmgF4-EVB7MH-zuCoMcTCDB1P5VcjrCALhUfxdefOpwxUgO0VquD1rmWql1NUcCBarL952PN78npLR8YebtTlskg0urixGWdae2rdKikPDQZ6lrf0LbKsMk9-U0Opi3Arek241=w807-h535-no?authuser=0)
 
 but it's early days and I'm still learning. In use it's very like Microsoft resource editor for Visual Basic / C# etc in that you place base objects then a "properties panel" at the side lets you adjust 100's of different settings for the object:
 
