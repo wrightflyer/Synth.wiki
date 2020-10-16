@@ -7,4 +7,5 @@ Link | Description
 [Research](https://github.com/wrightflyer/Synth/wiki/Research---Soft-Synths-and-really-cool-Android-apps) | Looking at other stuff for ideas
 [Components](https://github.com/wrightflyer/Synth/wiki/Components) | Bits and pieces I bought to get started
 [Experiments](https://github.com/wrightflyer/Synth/wiki/Experiments) | Some initial experiments
+[Simulation](https://github.com/wrightflyer/Synth/wiki/Simulation) | Using Simulators for development
 [Construction](https://github.com/wrightflyer/Synth/wiki/Construction) | Mechanical engineering fun
