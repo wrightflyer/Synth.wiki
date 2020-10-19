@@ -26,15 +26,15 @@ https://cherryaudio.com/news/2020-03-17/covid-19-voltage-modular-nucleus-free-fo
 
 On my Android tablets and phones I tried out a few of the offerings (obviously things are more "playable" on a tablet than a phone!). There are many free options. The ones currently on my phone are:
 
-Caustic
-Common Analog Synth
-DRC
-EasySynth
-Hexen
-ModSynth
-ORG 2021
-QiBird
-Synth FM
+* Caustic
+* Common Analog Synth
+* DRC
+* EasySynth
+* Hexen
+* ModSynth
+* ORG 2021
+* QiBird
+* Synth FM
 
 Now again maybe it's a personal thing but for me "ModSynth" stands out by a country mile. It's actually EXACTLY what I want to build in hardware. In fact I like it so much that I immediately paid for the in-app upgrade (£5 I think?) to get access to other "Lego building blocks". Get the "free" one from this link:
 
