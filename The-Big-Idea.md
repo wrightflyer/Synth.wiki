@@ -111,13 +111,13 @@ http://www.vstplanet.com/News/2012/Cheapo_Tone.htm
 
 and get one (or both) of the free DLL. In some directory unpack either DLL (CheapoTone.dll or VL1.dll) then copy into the same directory one of the NanoHost EXE files (start with 32 bit) and make sure the copy has the exact same name as the DLL so you end up with CheapoTone.exe or VL1.exe. Then run it and the world is your oyster! Great memories. Maybe also watch the videos on YouTube too. The key thing is the 8 digit number you put in the calculator memory before you switch to "ADSR" play mode. The 8 digits control:
 
-* 8th - waverform
+* 8th - waverform (0..9 = piano, fantasy, violin, flute, guitar1, guitar2, horn, electro1, electro2, eletro3)
 * 7th - Attack
 * 6th - Decay
 * 5th - Sustain Level
 * 4th - Sustain Time
 * 3rd - Release
-* 2nd - Tremolo
-* 1st - Vibrato
+* 2nd - Tremolo (lower digits = more effect)
+* 1st - Vibrato (ditto)
 
 If this doesn't inspire you to design your own synthesizer I don't know what will ;-)
