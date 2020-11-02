@@ -98,3 +98,26 @@ Having seen all this I started to look at what you could do with Teensy 4 + Audi
 Thus inspired I ordered up some [Components](https://github.com/wrightflyer/Synth/wiki/Components)
 
 I then tried some initial [Experiments](https://github.com/wrightflyer/Synth/wiki/Experiments)
+
+Update: Should have done this sooner but if you search "VL-1" on Youtube there's loads of good stuff about it. In particular there's a set of videos by "Keen on Keys" and in that he tells you about easily playing simulated VL-1 on a PC. First go to:
+
+https://www.tone2.com/nanohost.html
+
+At the bottom of the download page get the free download of NanoHost, unpack that somewhere - you basically want the 32 or 64 bit .exe file. Next go to:
+
+https://vst4free.com/plugin/259/
+or
+http://www.vstplanet.com/News/2012/Cheapo_Tone.htm
+
+and get one (or both) of the free DLL. In some directory unpack either DLL (CheapoTone.dll or VL1.dll) then copy into the same directory one of the NanoHost EXE files (start with 32 bit) and make sure the copy has the exact same name as the DLL so you end up with CheapoTone.exe or VL1.exe. Then run it and the world is your oyster! Great memories. Maybe also watch the videos on YouTube too. The key thing is the 8 digit number you put in the calculator memory before you switch to "ADSR" play mode. The 8 digits control:
+
+* 8th - waverform
+* 7th - Attack
+* 6th - Decay
+* 5th - Sustain Level
+* 4th - Sustain Time
+* 3rd - Release
+* 2nd - Tremolo
+* 1st - Vibrato
+
+If this doesn't inspire you to design your own synthesizer I don't know what will ;-)
