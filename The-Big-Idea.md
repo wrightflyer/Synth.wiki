@@ -105,9 +105,11 @@ https://www.tone2.com/nanohost.html
 
 At the bottom of the download page get the free download of NanoHost, unpack that somewhere - you basically want the 32 or 64 bit .exe file. Next go to:
 
-https://vst4free.com/plugin/259/
-or
-http://www.vstplanet.com/News/2012/Cheapo_Tone.htm
+https://vst4free.com/plugin/259/<br>
+or<br>
+http://www.vstplanet.com/News/2012/Cheapo_Tone.htm<br>
+or<br>
+https://vst4free.com/plugin/813/
 
 and get one (or both) of the free DLL. In some directory unpack either DLL (CheapoTone.dll or VL1.dll) then copy into the same directory one of the NanoHost EXE files (start with 32 bit) and make sure the copy has the exact same name as the DLL so you end up with CheapoTone.exe or VL1.exe. Then run it and the world is your oyster! Great memories. Maybe also watch the videos on YouTube too. The key thing is the 8 digit number you put in the calculator memory before you switch to "ADSR" play mode. The 8 digits control:
 
