@@ -9,3 +9,4 @@ Link | Description
 [Experiments](https://github.com/wrightflyer/Synth/wiki/Experiments) | Some initial experiments
 [Simulation](https://github.com/wrightflyer/Synth/wiki/Simulation) | Using Simulators for development
 [Construction](https://github.com/wrightflyer/Synth/wiki/Construction) | Mechanical engineering fun
+[Wavetable soundfonts](https://github.com/wrightflyer/Synth/wiki/Wavetable---SoundFonts-(SF2)) | Trying to find some sound samples
