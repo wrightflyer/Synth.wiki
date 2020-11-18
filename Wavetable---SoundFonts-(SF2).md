@@ -42,7 +42,7 @@ But then I wanted to try several VST at once (as well as the SF2 players there a
 Video: https://www.youtube.com/watch?v=4cFwUXSZgEs<br>
 Notes: https://transverseaudio.com/posts/best-free-daws-free-software-to-make-music
 
-Now before I watched that I had already downloaded and started to use LMMS but I found some problems with things like resizing VST windows so I then looked for alternatives. As that video will tell you the free version of Cakewalk https://www.bandlab.com/products/cakewalkturns out to be the best (in the interim I had also come across Waveform Free but there were things I found wrong in trying to use that too).
+Now before I watched that I had already downloaded and started to use LMMS but I found some problems with things like resizing VST windows so I then looked for alternatives. As that video will tell you the free version of Cakewalk https://www.bandlab.com/products/cakewalk turns out to be the best (in the interim I had also come across Waveform Free but there were things I found wrong in trying to use that too).
 
 So Cakewalk lets you run several VST at once. It happens that a MIDI controller I bought also gave access to a free copy of Ableton Live Lite so I've used that too but it's a bit "cumbersome" simply in terms of the size of the program and how long it takes to load.
 
