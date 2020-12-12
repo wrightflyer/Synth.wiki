@@ -66,3 +66,7 @@ But sadly the USB interfaces stopped working. :-( So I cut out more and still th
 If I get a small (non-GM) subset to work then I may begin to add back more and more until it breaks and end up with a better selection of instruments.
 
 Thinks: Not sure what GM sample maps to the "Fantasy" instrument that VL-1 had though ?!?
+
+UPDATE: basic programming error! I was creating an array of struct when it should be an array of pointer to struct so I finally got the long list of instruments to build without interfering with USB.
+
+Then several companies had "Black Friday" sales and I picked up a Teensy 4.1 (8M flash rather than 2M flash, more pins, USB host etc etc) for a great price so now I abandoned my "hand picked" list of cut down instruments and, instead tried to fit all 128 samples. I almost succeeded, I can get 125 of 128 in just over 4MB so Teensy 4.1 has almost another 4MB for other goodies.
